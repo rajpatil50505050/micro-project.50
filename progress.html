@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Progress - StudyHub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <a href="index.html"><img src="logo.png" alt="StudyHub logo" class="logo-img"></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="courses.html">Courses</a>
+    <a href="progress.html" class="active">Progress</a>
+    <a href="register.html">Register</a>
+  </nav>
+</header>
+
+<section>
+  <h2>Student Progress</h2>
+  <table border="1">
+    <tr>
+      <th>Sr.No.</th>
+      <th>Course</th>
+      <th>Lessons Done</th>
+      <th>Status</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>Web Fundamentals</td>
+      <td>12 / 15</td>
+      <td>In Progress</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Python Programming</td>
+      <td>20 / 20</td>
+      <td>Completed</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Mathematics</td>
+      <td>3 / 18</td>
+      <td>Just Started</td>
+    </tr>
+  </table>
+</section>
+
+<section>
+  <h2>Feedback / Review</h2>
+  <form id="feedbackForm">
+    Name:<br>
+    <input type="text" id="fbName"><br><br>
+    Course:<br>
+    <select id="fbCourse">
+      <option>Web Fundamentals</option>
+      <option>Python Programming</option>
+      <option>Mathematics</option>
+      <option>English Communication</option>
+    </select><br><br>
+    Rating:<br>
+    <input type="radio" name="rating" value="5" checked> 5
+    <input type="radio" name="rating" value="4"> 4
+    <input type="radio" name="rating" value="3"> 3
+    <input type="radio" name="rating" value="2"> 2
+    <input type="radio" name="rating" value="1"> 1<br><br>
+    Your review:<br>
+    <textarea id="fbText" rows="4" cols="30"></textarea><br><br>
+    <input type="submit" value="Send Feedback">
+    <input type="reset" value="Reset">
+  </form>
+  <p id="fbMsg"></p>
+</section>
+
+<section>
+  <h2>Student Reviews</h2>
+  <div class="box">
+    <h3>Aman - Python Programming</h3>
+    <p>Rating: 5 / 5</p>
+    <p>Very easy to understand. I finished the course in 6 weeks.</p>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<footer>
+  <p>&copy; 2026 StudyHub | Learn Today, Lead Tomorrow</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

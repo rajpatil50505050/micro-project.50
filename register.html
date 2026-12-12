@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register - StudyHub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <a href="index.html"><img src="logo.png" alt="StudyHub logo" class="logo-img"></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="courses.html">Courses</a>
+    <a href="progress.html">Progress</a>
+    <a href="register.html" class="active">Register</a>
+  </nav>
+</header>
+
+<section>
+  <h2>Register Now</h2>
+  <form id="regForm">
+    Name:<br>
+    <input type="text" id="name"><br><br>
+    Email id:<br>
+    <input type="text" id="email"><br><br>
+    Age:<br>
+    <input type="number" id="age"><br><br>
+    Course:<br>
+    <select id="course">
+      <option>Web Fundamentals</option>
+      <option>Python Programming</option>
+      <option>Mathematics</option>
+      <option>English Communication</option>
+    </select><br><br>
+    <input type="radio" name="level" checked> Beginner
+    <input type="radio" name="level"> Advanced<br><br>
+    Your goal:<br>
+    <textarea id="goal" rows="3" cols="30"></textarea><br><br>
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+  </form>
+  <p id="msg"></p>
+</section>
+
+<footer>
+  <p>&copy; 2026 StudyHub | Learn Today, Lead Tomorrow</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
